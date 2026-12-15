@@ -1,0 +1,29 @@
+{
+  "name": "genandreina",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GENANDREINA — Creative & Social Media Studio: web comercial + panel de propietaria",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js",
+    "test": "node --test test/*.test.js",
+    "owner:create": "node scripts/owner.js create",
+    "owner:reset-password": "node scripts/owner.js reset-password",
+    "owner:reset-2fa": "node scripts/owner.js reset-2fa",
+    "restore": "node scripts/restore.js"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6"
+  }
+}
