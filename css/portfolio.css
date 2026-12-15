@@ -1,0 +1,27 @@
+/* Portfolio only — GENANDREINA */
+.pf-filters{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 2rem}
+.pf-filter{font:inherit;font-size:.88rem;color:var(--wine);background:transparent;border:1px solid var(--line);border-radius:100px;padding:.6rem 1rem;cursor:pointer}
+.pf-filter[aria-pressed=true]{background:var(--wine);color:var(--cream);border-color:var(--wine)}
+.pf-filter:focus-visible,.pf-card-link:focus-visible,.pf-zoom:focus-visible,.pf-close:focus-visible{outline:2px solid var(--wine);outline-offset:4px}
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:1.6rem;align-items:start}
+.pf-card{border:1px solid var(--line);background:#fffaf2;border-radius:var(--r);overflow:hidden;max-width:480px}
+.pf-card[hidden],#pf-empty[hidden]{display:none}
+.pf-card-link{display:block;color:inherit;text-decoration:none}
+.pf-card-body{padding:1.35rem}
+.pf-card-body .eyebrow{font-size:.72rem}
+.pf-card-body h2{margin:.35rem 0;font-size:2rem}
+.pf-more{color:var(--wine);font-weight:500;margin-top:.85rem}
+.pf-image{display:grid;position:relative;place-items:center;aspect-ratio:1/1;background:var(--paper);overflow:hidden;width:100%}
+.pf-image img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;z-index:1}
+.pf-image img[hidden]{display:none}
+.pf-image-fallback{color:var(--wine);padding:1rem;text-align:center}
+.pf-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(1.5rem,5vw,4rem);margin-bottom:3rem}
+.pf-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.4rem;margin-top:1.2rem}
+.pf-gallery figure{margin:0}.pf-gallery figcaption{font-size:.88rem;color:var(--muted);padding-top:.6rem}
+.pf-zoom{display:block;cursor:zoom-in;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.pf-dialog{max-width:calc(100vw - 2rem);max-height:calc(100dvh - 2rem);width:max-content;padding:0;border:0;background:var(--ink);color:var(--cream);overflow:visible}
+.pf-dialog::backdrop{background:rgba(20,15,16,.88)}
+.pf-dialog img{display:block;width:auto;height:auto;max-width:calc(100vw - 2rem);max-height:calc(100dvh - 2rem);object-fit:contain}
+.pf-close{position:absolute;right:.4rem;top:.4rem;z-index:2;border:0;border-radius:50%;width:2.5rem;height:2.5rem;background:var(--cream);color:var(--ink);font:1.8rem/1 sans-serif;cursor:pointer}
+.pf-back{color:var(--wine)}
+@media(max-width:700px){.pf-intro{grid-template-columns:1fr}.pf-filters{gap:.4rem}.pf-filter{padding:.5rem .75rem}.pf-gallery{grid-template-columns:1fr}}
