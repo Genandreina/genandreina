@@ -67,7 +67,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0 0
 .hero{padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,7vw,6rem);overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,5rem);align-items:center}
 .hero-art{position:relative;max-width:460px;justify-self:center;width:100%}
-.hero-quote{position:absolute;left:-1.8rem;bottom:2rem;background:var(--cream);padding:.9rem 1.2rem;max-width:230px;border:1px solid var(--line);font-size:1.2rem;line-height:1.25;color:var(--wine);box-shadow:0 12px 30px -18px rgba(33,28,30,.4)}
+.hero-quote{position:absolute;z-index:3;left:-1.8rem;bottom:2rem;background:var(--cream);padding:.9rem 1.2rem;max-width:230px;border:1px solid var(--line);font-size:1.2rem;line-height:1.25;color:var(--wine);box-shadow:0 12px 30px -18px rgba(33,28,30,.4)}
 .deco{position:absolute;color:var(--wine)}.deco-star{right:-.4rem;top:1rem;width:34px}.deco-star .star{width:34px;height:34px}.deco-line{left:-2.6rem;top:3rem;bottom:40%;width:1px;background:var(--wine);opacity:.4}
 /* marcos fotográficos asimétricos */
 .frame{position:relative;margin:0}
