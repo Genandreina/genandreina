@@ -25,3 +25,7 @@
 .pf-close{position:absolute;right:.4rem;top:.4rem;z-index:2;border:0;border-radius:50%;width:2.5rem;height:2.5rem;background:var(--cream);color:var(--ink);font:1.8rem/1 sans-serif;cursor:pointer}
 .pf-back{color:var(--wine)}
 @media(max-width:700px){.pf-intro{grid-template-columns:1fr}.pf-filters{gap:.4rem}.pf-filter{padding:.5rem .75rem}.pf-gallery{grid-template-columns:1fr}}
+
+/* Food concepts: uniform 4:5 post previews; lightbox retains complete images. */
+.pf-gallery-posts .pf-image{aspect-ratio:4/5}
+.pf-gallery-posts .pf-image img{object-fit:cover;object-position:center}
