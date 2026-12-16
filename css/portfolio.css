@@ -29,3 +29,7 @@
 /* Food concepts: uniform 4:5 post previews; lightbox retains complete images. */
 .pf-gallery-posts .pf-image{aspect-ratio:4/5}
 .pf-gallery-posts .pf-image img{object-fit:cover;object-position:center}
+
+/* Gastronomic project square cover without letterboxing. */
+.pf-card-food .pf-image{aspect-ratio:1/1}
+.pf-card-food .pf-image img{object-fit:cover;object-position:center}
