@@ -33,3 +33,24 @@
 /* Gastronomic project square cover without letterboxing. */
 .pf-card-food .pf-image{aspect-ratio:1/1}
 .pf-card-food .pf-image img{object-fit:cover;object-position:center}
+
+/* Mi Balance — brand presentation and case study. */
+.pf-mb-cover{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.8rem;background:linear-gradient(145deg,#102b3e,#0b5966);color:#fff;padding:6%;aspect-ratio:1/1;box-sizing:border-box;overflow:hidden}
+.pf-mb-brand{display:flex;align-items:center;gap:.55rem;font-weight:600;font-size:clamp(1rem,3vw,1.35rem)}
+.pf-mb-icon{width:3rem;height:3rem;display:block;flex:none;border-radius:.65rem;background-image:url('/genandreina/media/mi-balance/exploracion.webp');background-repeat:no-repeat;background-size:348% auto;background-position:4.6% 44%}
+.pf-mb-tagline{font-size:.82rem;color:#d0f0ef;margin:0}
+.pf-mb-screen{width:100%;padding:.4rem;border-radius:.55rem;background:#0b1c2a;box-shadow:0 10px 24px #071b2f80;box-sizing:border-box}
+.pf-mb-screen img{width:100%;height:auto;display:block;border-radius:.3rem}
+.pf-mb-feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem;margin:1.2rem 0 2.8rem}
+.pf-mb-feature{border:1px solid var(--line);border-radius:var(--r);padding:1.3rem;background:#fffaf2}
+.pf-mb-feature h3{margin:0 0 .45rem;font-size:1.05rem}
+.pf-mb-feature p{margin:0}
+.pf-mb-hero{margin:0 0 2.8rem;border-radius:var(--r);overflow:hidden;background:linear-gradient(145deg,#102b3e,#0b5966);padding:clamp(1rem,4vw,3rem)}
+.pf-mb-hero .pf-mb-screen{max-width:950px;margin:0 auto}
+.pf-mb-hero figcaption{color:#d0f0ef;margin-top:1rem;font-size:.88rem;text-align:center}
+.pf-mb-identity{margin:1rem 0 2.5rem;max-width:850px}
+.pf-mb-identity img{display:block;width:100%;height:auto}
+.pf-mb-identity figcaption{color:var(--muted);font-size:.9rem;margin-top:.7rem}
+.pf-mb-cta{display:inline-flex;align-items:center;justify-content:center;background:var(--wine);color:#fffaf2;text-decoration:none;padding:.75rem 1.25rem;border-radius:100px;font-weight:600;margin-top:.8rem}
+.pf-mb-cta:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+.pf-mb-cta:hover{opacity:.9}
