@@ -1,0 +1,44 @@
+/* GENANDREINA — compact commercial plans catalogue */
+.plan-catalog .catalog-hero{padding:clamp(2.4rem,5vw,4.4rem) 0 2.3rem}
+.plan-catalog .catalog-hero .display{font-size:clamp(2.9rem,5.2vw,4.55rem);margin:.35rem 0 .65rem}
+.plan-catalog .catalog-hero .eyebrow{margin-bottom:.55rem}
+.plan-catalog .catalog-hero .lead{margin:.65rem 0 0;max-width:62ch;font-size:1.04rem;line-height:1.65}
+.plan-catalog .catalog-content{padding:0 0 clamp(2.5rem,5vw,4rem)}
+.catalog-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;align-items:stretch}
+.catalog-plan{display:flex;flex-direction:column;min-width:0;background:#fffbf5;border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.35rem,2.4vw,2rem);color:var(--ink)}
+.catalog-plan-featured{background:var(--wine);color:var(--cream);border-color:var(--wine)}
+.catalog-plan h2{color:var(--wine);font-size:clamp(2.25rem,3.8vw,3rem);margin:0 0 .65rem;overflow-wrap:normal}
+.catalog-plan-featured h2{color:var(--cream)}
+.catalog-plan .catalog-description{color:var(--muted);font-size:1rem;line-height:1.5;margin:0 0 1.15rem;min-height:3em}
+.catalog-plan-featured .catalog-description{color:var(--cream)}
+.catalog-plan ul{padding:0;margin:0 0 1.45rem;list-style:none;border-top:1px solid var(--line);flex:1}
+.catalog-plan li{display:flex;align-items:flex-start;gap:.65rem;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.92rem;line-height:1.45}
+.catalog-plan li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--wine);margin-top:.45rem}
+.catalog-plan-featured li::before{background:var(--rose)}
+.catalog-plan-featured ul,.catalog-plan-featured li{border-color:rgba(250,243,232,.23)}
+.catalog-plan a{margin-top:auto;align-self:stretch;text-align:center;justify-content:center}
+.catalog-plan-featured .btn{background:var(--cream);border-color:var(--cream);color:var(--wine)}
+.catalog-plan-featured .btn:hover{background:var(--rose);border-color:var(--rose);color:var(--wine-d)}
+.catalog-plan-featured :focus-visible{outline-color:var(--rose)}
+.catalog-details{margin-top:1.15rem;border:1px solid var(--line);background:#fffaf2;border-radius:var(--r);overflow:hidden}
+.catalog-details>summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;padding:1.1rem 1.4rem;font-weight:600;color:var(--wine)}
+.catalog-details>summary::-webkit-details-marker{display:none}
+.catalog-details>summary:after{content:"+";font:500 1.6rem/1 var(--sans);flex:none}
+.catalog-details[open]>summary:after{content:"−"}
+.catalog-details>summary:focus-visible{outline-offset:-4px}
+.catalog-detail-inner{padding:0 1.4rem 1.4rem}
+.catalog-detail-inner .micro{margin:0 0 1rem}
+.catalog-detail-inner .tablewrap{border:1px solid var(--line);border-radius:9px}
+.catalog-detail-inner .compare{font-size:.91rem}
+.catalog-detail-inner .compare td,.catalog-detail-inner .compare th{padding:.65rem .8rem}
+.catalog-extra-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1.6rem}
+.catalog-extra-grid .card{padding:.95rem 0;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none}
+.catalog-extra-grid .card h3{font-family:var(--sans);font-size:.97rem;font-weight:600;line-height:1.35;margin:0 0 .25rem;color:var(--wine)}
+.catalog-extra-grid .card p{font-size:.9rem;line-height:1.5;margin:0}
+.catalog-note{font-size:.9rem;color:var(--muted);margin:1rem 0 0;line-height:1.55}
+.catalog-note strong{color:var(--ink)}
+.plan-catalog .cta-band{padding:clamp(2.4rem,4vw,3.5rem) 0}
+.plan-catalog .cta-band .h2{margin-bottom:.45rem}
+.plan-catalog .cta-band .lead{margin:.4rem auto 1rem;font-size:1.02rem}
+@media(max-width:900px){.catalog-plans{grid-template-columns:1fr;gap:.85rem}.catalog-plan .catalog-description{min-height:0}.catalog-plan h2{font-size:2.6rem}.catalog-plan ul{margin-bottom:1rem}.catalog-plan li{padding:.55rem 0}.catalog-plan a{align-self:flex-start}}
+@media(max-width:560px){.catalog-extra-grid{grid-template-columns:1fr;gap:.2rem}.catalog-details>summary{padding:1rem}.catalog-detail-inner{padding:0 1rem 1rem}.catalog-plan a{align-self:stretch}.catalog-plans .catalog-plan{padding:1.25rem}}
