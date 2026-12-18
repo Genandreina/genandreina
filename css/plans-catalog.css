@@ -42,3 +42,17 @@
 .plan-catalog .cta-band .lead{margin:.4rem auto 1rem;font-size:1.02rem}
 @media(max-width:900px){.catalog-plans{grid-template-columns:1fr;gap:.85rem}.catalog-plan .catalog-description{min-height:0}.catalog-plan h2{font-size:2.6rem}.catalog-plan ul{margin-bottom:1rem}.catalog-plan li{padding:.55rem 0}.catalog-plan a{align-self:flex-start}}
 @media(max-width:560px){.catalog-extra-grid{grid-template-columns:1fr;gap:.2rem}.catalog-details>summary{padding:1rem}.catalog-detail-inner{padding:0 1rem 1rem}.catalog-plan a{align-self:stretch}.catalog-plans .catalog-plan{padding:1.25rem}}
+/* Cumulative social packages and digital project services */
+.catalog-section-title{font-size:clamp(2rem,4vw,2.7rem);margin:0 0 1.15rem;color:var(--wine)}
+.catalog-inherits{font-weight:600;font-size:.88rem;line-height:1.45;margin:0 0 .65rem;color:var(--wine)}
+.catalog-plan-featured .catalog-inherits{color:var(--cream)}
+.catalog-web{margin:clamp(2.5rem,5vw,4.2rem) 0 0;padding-top:clamp(1.7rem,3vw,2.7rem);border-top:1px solid var(--line)}
+.catalog-web .catalog-section-title{margin-bottom:.4rem}
+.catalog-web-lead{margin:0 0 1.4rem;color:var(--muted);max-width:60ch}
+.catalog-web-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+.catalog-web-card{min-width:0;background:#fffbf5;border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.2rem,2.2vw,1.8rem)}
+.catalog-web-card h3{margin:0 0 .55rem;color:var(--wine);font-size:clamp(1.75rem,2.8vw,2.2rem);line-height:1.1}
+.catalog-web-card p{font-size:.94rem;line-height:1.5;margin:0 0 .35rem}
+.catalog-web-card p:last-child{margin:0;color:var(--muted)}
+.catalog-web-cta{margin-top:1.15rem}
+@media(max-width:620px){.catalog-web-grid{grid-template-columns:1fr;gap:.8rem}.catalog-web-cta{display:flex;justify-content:center;text-align:center}}
